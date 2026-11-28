@@ -1602,13 +1602,10 @@
 *.home-assistant.nest.com
 *.home.nest.com
 *.hvac-diag.nest.com
-*.images.mail.nest.com
 *.logsink.devices.nest.com
 *.marketing-assets.nest.com
 *.myaccount.nest.com
 *.nssbridge.nest.com
-*.pdb-mysql-proxy01.data01.iad01.hq.nest.com
-*.pdb-mysql-proxy02.data01.iad01.hq.nest.com
 *.pro.nest.com
 *.resource-gateway.api.nest.com
 *.shield-home.nest.com
