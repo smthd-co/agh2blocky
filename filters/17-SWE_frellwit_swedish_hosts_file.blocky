@@ -209,7 +209,6 @@ bidder-cdn.fra1.cdn.digitaloceanspaces.com
 bilpolicydi.bytelab.dk
 biowebb-data.s3.amazonaws.com
 bitstarz.com
-bongeo.bonad.io
 booli.containers.piwik.pro
 booli-logger.prod.booli.se
 boost-cdn.manatee.dk
@@ -407,7 +406,6 @@ delivery.adnuntius.com
 delivery.adten.eu
 des.smartclip.net
 dev.visualwebsiteoptimizer.com
-di.insplanet.com
 digidip.net
 digitalaudience.io
 digitaliseringsinitiativet.se
@@ -453,14 +451,12 @@ events-collector.spot.im
 exitintel.com
 expo.ads.ramsalt.com
 ext.track.tappx.com
-extern.prisjakt.nu
 external.reseguiden.se
 ezodn.com
 ezoicanalytics.com
 f.convertkit.com
 faro-collector-prod-eu-west-0.grafana.net
 fastlane.rubiconproject.com
-feed.aservice.tools
 feedads.feedblitz.com
 findbetterresults.com
 flag.lab.eu.amplitude.com
@@ -523,7 +519,6 @@ id.crwdcntrl.net
 idpt.360yield.com
 images.passendo.com
 images-ads.aland.com
-img.ascontentcloud.com
 img.upsales.com
 img06.en25.com
 imp.tradedoubler.com
@@ -591,7 +586,6 @@ loader.wisepops.com
 loadr.exelator.com
 log.cookieyes.com
 log.medietall.no
-logs.spilgames.com
 logx.optimizely.com
 log-api.newrelic.com
 look.ufinkln.com
@@ -706,7 +700,6 @@ publish.ne.cision.com
 publish-int.se
 pushcrew.com
 push-notifications.top
-pxl.host
 r.existenz.se
 r1.ddlnk.net
 rabble-res.cloudinary.com
@@ -739,6 +732,7 @@ route.carambo.la
 royapp.com
 rpofsweden.com
 rpofsweden.se
+rqs.eurocampings.se
 rtax.criteo.com
 rumcdn.geoedge.be
 rum-collector-2.pingdom.net
@@ -746,6 +740,7 @@ rum-http-intake.logs.datadoghq.eu
 rum-reporter-prod.exp.bn.nr
 rum-static.pingdom.net
 runtnc.net
+rytics.eurocampings.se
 s.cartbooster.io
 s.moatads.com
 s.ntv.io
@@ -914,7 +909,6 @@ thomann.clickfire.de
 ti.tradetracker.net
 tm.tradetracker.net
 to.getnitropack.com
-tools.ascontentcloud.com
 tools.tradedoubler.com
 toppmarkensverige.com
 tourn.co
@@ -1125,7 +1119,6 @@ www.adsmatcher.com
 www.adsnet.se
 www.alphalete.com.se
 www.anrdoezrs.net
-www.aservice.tools
 www.awin1.com
 www.awltovhc.com
 www.blogtoplist.se
