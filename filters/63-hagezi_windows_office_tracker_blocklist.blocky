@@ -37,12 +37,7 @@
 *.c.bingapis.com
 *.measure.office.net.edgesuite.net
 *.75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net
-*.ecs.nel.measure.office.net.homeonair.net
-*.excelonline.nel.measure.office.net.homeonair.net
-*.m365cdn.nel.measure.office.net.homeonair.net
-*.onenoteonline.nel.measure.office.net.homeonair.net
-*.spo.nel.measure.office.net.homeonair.net
-*.teams.nel.measure.office.net.homeonair.net
+*.measure.office.net.homeonair.net
 *.auc-visio-telemetry.officeapps.live.com
 *.brc-visio-telemetry.officeapps.live.com
 *.cac-visio-telemetry.officeapps.live.com
@@ -308,8 +303,7 @@
 *.diagnostics-eudb.office.com
 *.measure.office.com
 *.measure.office.net
-*.identity.nel.measure.office.net.intern.schreinereistumpf.de
-*.prod.editor.ads.trafficmanager.net
+*.measure.office.net.intern.schreinereistumpf.de
 *.tracker.flightview.com.trafficmanager.net
 *.events.data.trafficmanager.net
 *.vortex.data.trafficmanager.net
@@ -324,6 +318,7 @@
 *.ppc-powerpoint-telemetry.wac.trafficmanager.net
 *.ppc-word-telemetry.wac.trafficmanager.net
 *.word-telemetry.wac.trafficmanager.net
+*.ads.trafficmanager.net
 *.adsdk.trafficmanager.net
 *.agps-location-livenet.trafficmanager.net
 *.analytics.trafficmanager.net
@@ -347,7 +342,6 @@
 *.o365diagtelemetry.trafficmanager.net
 *.office-events-data.trafficmanager.net
 *.oms-analytics.trafficmanager.net
-*.partnerfraudevents.trafficmanager.net
 *.pixel-sync.trafficmanager.net
 *.self-events-data.trafficmanager.net
 *.ssp-prod-eastus-nonmutt.trafficmanager.net
